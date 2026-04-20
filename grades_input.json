@@ -1,0 +1,23 @@
+{
+  "answer_key": {
+    "questions": ["Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8", "Q9", "Q10"],
+    "answers": ["A", "B", "C", "D", "A", "B", "C", "D", "A", "B"]
+  },
+  "students": [
+    {
+      "name": "Ava Perfect",
+      "id": "S001",
+      "answers": ["A", "B", "C", "D", "A", "B", "C", "D", "A", "B"]
+    },
+    {
+      "name": "Ben Average",
+      "id": "S002",
+      "answers": ["A", "B", "D", "D", "A", "C", "C", "D", "B", "B"]
+    },
+    {
+      "name": "Cara Failing",
+      "id": "S003",
+      "answers": ["D", "D", "D", "D", "D", "D", "D", "D", "D", "D"]
+    }
+  ]
+}

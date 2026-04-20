@@ -1,0 +1,24 @@
+Grade Report
+============================================================
+Questions: 10
+
+Individual Results
+------------------------------------------------------------
+Ava Perfect (ID: S001) - 10/10 (100.0%) - Grade: A
+Ben Average (ID: S002) - 7/10 (70.0%) - Grade: C
+Cara Failing (ID: S003) - 2/10 (20.0%) - Grade: F
+
+Class Statistics (valid submissions only)
+------------------------------------------------------------
+Count graded: 3
+Average: 63.3%
+High: Ava Perfect (ID: S001) - 100.0% (A)
+Low: Cara Failing (ID: S003) - 20.0% (F)
+
+Grade Distribution
+------------------------------------------------------------
+A: 1
+B: 0
+C: 1
+D: 0
+F: 1

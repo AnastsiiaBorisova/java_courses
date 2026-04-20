@@ -1,6 +1,7 @@
+# API tests
 pytest
 requests
+# Data + charts (steps, quarterly report, win/loss, activity_dashboard)
 pandas>=2.0
 matplotlib>=3.7
 openpyxl>=3.1
-
